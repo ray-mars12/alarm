@@ -1,0 +1,125 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background: #0a0a0a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.phone {
+  width: 380px;
+  height: 720px;
+  background: url('https://i.ytimg.com/vi/5OSFErxU0S0/maxresdefault.jpg') center/cover no-repeat;
+  border-radius: 55px;
+  overflow: hidden;
+  box-shadow: 0 0 50px rgba(255, 180, 80, 0.8);
+  position: relative;
+}
+
+.screen {
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 50px 25px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+.header {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+.rings {
+  position: relative;
+  width: 240px;
+  height: 240px;
+  margin: 30px 0 40px;
+}
+
+.ring {
+  position: absolute;
+  border: 5px solid rgba(255,255,255,0.8);
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  animation: ringPulse 4.5s infinite ease-out;
+}
+
+.ring:nth-child(1) { width: 160px; height: 160px; }
+.ring:nth-child(2) { width: 210px; height: 210px; animation-delay: 0.8s; }
+.ring:nth-child(3) { width: 260px; height: 260px; animation-delay: 1.6s; }
+
+.heart {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 95px;
+  z-index: 10;
+  cursor: pointer;
+}
+
+.count {
+  font-size: 110px;
+  font-weight: 700;
+  color: white;
+  text-shadow: 0 0 25px rgba(255,255,255,0.9);
+  margin: 10px 0 8px;
+}
+
+.label {
+  font-size: 18px;
+  opacity: 0.95;
+}
+
+/* Нижняя кнопка как на фото */
+.bottom-ring-btn {
+  margin-top: auto;
+  width: 72px;
+  height: 72px;
+  background: rgba(255,255,255,0.95);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.concentric-rings {
+  position: relative;
+  width: 48px;
+  height: 48px;
+}
+
+.circle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border: 2px solid #e11d48;
+  border-radius: 50%;
+}
+
+.circle:nth-child(1) { width: 48px; height: 48px; }
+.circle:nth-child(2) { width: 34px; height: 34px; }
+
+.heart-small {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 20px;
+}
+
+@keyframes ringPulse {
+  0% { transform: translate(-50%, -50%) scale(0.6); opacity: 0.9; }
+  100% { transform: translate(-50%, -50%) scale(2.0); opacity: 0; }
+}
